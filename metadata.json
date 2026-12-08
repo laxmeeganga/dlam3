@@ -1,0 +1,8 @@
+{
+  "name": "Divine Love American Mission",
+  "description": "Florida-based 501(c)(3) charitable organization partnering with Divine Love Charitable Trust in India to advance education, clean water, women's empowerment, and elder care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
